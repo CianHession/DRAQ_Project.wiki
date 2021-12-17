@@ -10,7 +10,7 @@ Create new Item
 Update existing Item(s)
 Delete Item(s)
 
-#How to run the application
+# How to run the application
 You must **clone this git repository**, then open the application in **Visual Studio Code**.
 Right Click the **"BackEnd"** folder, click **"Open In Integrated Terminal"**, once this opens type **"node server.js"**
 You will find the application running at **"http://localhost:4000"**
