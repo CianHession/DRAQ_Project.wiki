@@ -18,9 +18,10 @@ If you wish to see the data currently in the Database, you can find it at **"htt
 
 # Application Images
 **Homepage**
-
+![](https://github.com/CianHession/DRAQ_Project/blob/main/images/home.png)
 **Products Page**
- 
+![](https://github.com/CianHession/DRAQ_Project/blob/main/images/products.png) 
 ** Adding New Item **
-
+![](https://github.com/CianHession/DRAQ_Project/blob/main/images/add.png)
 ** Updating Product Example **
+![](https://github.com/CianHession/DRAQ_Project/blob/main/images/update.png)
