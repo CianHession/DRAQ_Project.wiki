@@ -6,9 +6,9 @@ The applications allows item creation, as well as offering the ability to update
 The application also offers API Support, containing data relating to the items inside the database
 
 ## Features
-Create new Item
-Update existing Item(s)
-Delete Item(s)
+* Create new Item
+* Update existing Item(s)
+* Delete Item(s)
 
 # How to run the application
 You must **clone this git repository**, then open the application in **Visual Studio Code**.
