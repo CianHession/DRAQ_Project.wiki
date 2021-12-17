@@ -17,4 +17,10 @@ You will find the application running at **"http://localhost:4000"**
 If you wish to see the data currently in the Database, you can find it at **"http://localhost:4000/api/items"**
 
 # Application Images
+**Homepage**
+
+**Products Page**
  
+** Adding New Item **
+
+** Updating Product Example **
